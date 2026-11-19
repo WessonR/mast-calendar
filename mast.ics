@@ -30,7 +30,7 @@ SUMMARY:Memorial Day
 UID:82d1ee8a9bd58630cecf0fa1cbf079159403e8ef39bfde321e654119cb3c57c8
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Authority: 36 U.S.C. 129\nReason: Federal law requests that the U.S. flag be displayed at half-staff from sunrise to sunset on National Pearl Harbor Remembrance Day. The observance honors the service members and civilians who died in the December 7\, 1941 attack and remembers the sacrifice that drew the nation into World War II.\nSource: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title36-section129&num=0&edition=prelim
+DESCRIPTION:Authority: 36 U.S.C. 129\nReason: Federal law requests an annual presidential proclamation calling for the U.S. flag to be displayed at half-staff on December 7. Mast’s recurring calendar uses sunrise to sunset as its display policy. The observance honors the service members and civilians who died in the attack on Pearl Harbor and remembers the sacrifice that drew the nation into World War II.\nSource: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title36-section129&num=0&edition=prelim
 DTEND:20271207T224852Z
 DTSTART:20271207T131409Z
 SUMMARY:National Pearl Harbor Remembrance Day
@@ -93,7 +93,7 @@ SUMMARY:Patriot Day
 UID:47b927ad40bd163e1e1bd476d5fe0b177ff17ff8f1451544062c52ff070de858
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Authority: 36 U.S.C. 129\nReason: Federal law requests that the U.S. flag be displayed at half-staff from sunrise to sunset on National Pearl Harbor Remembrance Day. The observance honors the service members and civilians who died in the December 7\, 1941 attack and remembers the sacrifice that drew the nation into World War II.\nSource: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title36-section129&num=0&edition=prelim
+DESCRIPTION:Authority: 36 U.S.C. 129\nReason: Federal law requests an annual presidential proclamation calling for the U.S. flag to be displayed at half-staff on December 7. Mast’s recurring calendar uses sunrise to sunset as its display policy. The observance honors the service members and civilians who died in the attack on Pearl Harbor and remembers the sacrifice that drew the nation into World War II.\nSource: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title36-section129&num=0&edition=prelim
 DTEND:20261207T224851Z
 DTSTART:20261207T131423Z
 SUMMARY:National Pearl Harbor Remembrance Day
