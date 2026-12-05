@@ -79,6 +79,13 @@ SUMMARY:Governor Mike Parson orders flags to half-staff for Patriot Day
 UID:d572aebb86bc67f00a567d0c4b06e666bd38ec6fa1b5625618321f49d5db770d
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Authority: Missouri Governor\nReason: Governor Mike Kehoe has ordered U.S. and Missouri flags to be flown at half-staff on December 7 in honor of National Pearl Harbor Remembrance Day.\nSource: https://governor.mo.gov/media/6566/download
+DTEND:20261207T224851Z
+DTSTART:20261207T131423Z
+SUMMARY:Governor Kehoe orders flags to half-staff for National Pearl Harbor Remembrance Day
+UID:b70d581e35bb65182039282add63a932bd7447bdd97fc19dc5a8aac8121e454a
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Authority: Missouri Governor\nReason: Governor Mike Kehoe ordered the U.S. and Missouri flags to be flown at half-staff on Monday\, December 7\, 2026\, in honor of Raytown Police Department Corporal Joshua Phillip Kerr. The order applies at government buildings in Jackson County\, all police stations\, sheriffs’ offices\, and Missouri State Highway Patrol general and troop headquarters across Missouri.\nSource: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 DTEND:20261207T224851Z
 DTSTART:20261207T131423Z
@@ -100,7 +107,7 @@ SUMMARY:Patriot Day
 UID:47b927ad40bd163e1e1bd476d5fe0b177ff17ff8f1451544062c52ff070de858
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Authority: 36 U.S.C. 129\nReason: Federal law requests an annual presidential proclamation calling for the U.S. flag to be displayed at half-staff on December 7. Mast’s recurring calendar uses sunrise to sunset as its display policy. The observance honors the service members and civilians who died in the attack on Pearl Harbor and remembers the sacrifice that drew the nation into World War II.\nSource: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title36-section129&num=0&edition=prelim
+DESCRIPTION:Authority: US Congress\nReason: Federal law requests an annual presidential proclamation calling for the U.S. flag to be displayed at half-staff on December 7. Mast’s recurring calendar uses sunrise to sunset as its display policy. The observance honors the service members and civilians who died in the attack on Pearl Harbor and remembers the sacrifice that drew the nation into World War II.\nSource: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title36-section129&num=0&edition=prelim
 DTEND:20261207T224851Z
 DTSTART:20261207T131423Z
 SUMMARY:National Pearl Harbor Remembrance Day
