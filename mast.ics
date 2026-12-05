@@ -79,6 +79,13 @@ SUMMARY:Governor Mike Parson orders flags to half-staff for Patriot Day
 UID:d572aebb86bc67f00a567d0c4b06e666bd38ec6fa1b5625618321f49d5db770d
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Authority: Missouri Governor\nReason: Governor Mike Kehoe ordered the U.S. and Missouri flags to be flown at half-staff on Monday\, December 7\, 2026\, in honor of Raytown Police Department Corporal Joshua Phillip Kerr. The order applies at government buildings in Jackson County\, all police stations\, sheriffs’ offices\, and Missouri State Highway Patrol general and troop headquarters across Missouri.\nSource: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
+DTEND:20261207T224851Z
+DTSTART:20261207T131423Z
+SUMMARY:Governor Kehoe orders flags to half-staff for Corporal Joshua Phillip Kerr
+UID:44f0b5252c36451f081c4278792a7cf4975f227160f7f39b657083f5d3d6ab30
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Authority: Missouri Governor\nReason: In honor of St. Louis Metropolitan Police Department Officer Gregory T. Triplett\, Governor Mike Kehoe ordered flags to be flown at half-staff on April 13\, 2026\, from sunrise to sunset.\nSource: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-st-louis-metropolitan
 DTEND:20260414T004357Z
 DTSTART:20260413T113637Z
