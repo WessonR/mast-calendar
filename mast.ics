@@ -16,13 +16,6 @@ SUMMARY:President Donald J. Trump has ordered the flag of the United States shal
 UID:1d01ffe65d23a535cddae431f535f02a3eb6339bbb8a129f6831d5f512298c1b
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Authority: US President\nReason: President Donald Trump ordered all American flags throughout the United States lowered to half-staff in honor of the life and achievements of Senator Lindsey Graham. Flags are to remain lowered until 6 p.m. on Saturday\, July 18\, 2026.\nSource: https://www.whitehouse.gov/presidential-actions/2026/07/death-of-senator-lindsey-graham/
-DTEND:20260719T010000Z
-DTSTART:20260713T003000Z
-SUMMARY:President Trump orders flags to half-staff in honor of Senator Lindsey Graham
-UID:8842f3fab76883193feaecee23509560f996c1898d75526a55e76965ea30a66e
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Authority: 4 U.S.C. 6(d) and 4 U.S.C. 7(m)\nReason: The U.S. Flag Code provides that the flag is displayed at half-staff until noon on Memorial Day\, then raised to full-staff for the remainder of the day. The morning lowering honors those who died while serving in the U.S. Armed Forces\, while the noon raising symbolizes the nation carrying their legacy forward.\nSource: https://uscode.house.gov/us/usc/t4/s6/
 DTEND:20260525T170000Z
 DTSTART:20260525T105104Z
@@ -91,6 +84,13 @@ DTEND:20261207T224851Z
 DTSTART:20261207T131423Z
 SUMMARY:Governor Kehoe orders flags to half-staff for Corporal Joshua Phillip Kerr
 UID:44f0b5252c36451f081c4278792a7cf4975f227160f7f39b657083f5d3d6ab30
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Authority: US President\nReason: President Donald Trump ordered all American flags throughout the United States lowered to half-staff in honor of the life and achievements of Senator Lindsey Graham. Flags are to remain lowered until 6 p.m. on Saturday\, July 18\, 2026.\nSource: https://www.whitehouse.gov/presidential-actions/2026/07/death-of-senator-lindsey-graham/
+DTEND:20260719T010000Z
+DTSTART:20260713T003000Z
+SUMMARY:Death of Senator Lindsey Graham
+UID:33aebbb854d6625e4a069c85057c0825df0250ba67f3939d8f79816a21e8b376
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Authority: Missouri Governor\nReason: In honor of St. Louis Metropolitan Police Department Officer Gregory T. Triplett\, Governor Mike Kehoe ordered flags to be flown at half-staff on April 13\, 2026\, from sunrise to sunset.\nSource: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-st-louis-metropolitan
